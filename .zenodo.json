@@ -1,0 +1,33 @@
+{
+  "title": "2026 US Payment Processor & Marketplace Fee Benchmarks (Open Dataset)",
+  "upload_type": "dataset",
+  "description": "<p>Structured CC-BY-4.0 benchmark dataset (<code>data/us-payment-marketplace-fees-2026.csv</code>) covering 20 major US payment processors, e-commerce platforms, freelancer networks, and digital marketplaces (Stripe, PayPal, Square, Shopify Payments, Venmo Business, Etsy, eBay, Amazon, Poshmark, Mercari, Depop, Upwork, Fiverr, Gumroad, Patreon, Substack, Ko-fi, TickPick, StubHub, and StockX).</p><p>Each record includes published percentage and fixed fee formulas, net take-home payout on a standard $100.00 USD transaction, and exact reverse-invoice pass-through gross-up amounts.</p><ul><li><strong>Interactive Calculators (all 20 platforms):</strong> <a href=\"https://usfeeledger.com/\">FeeLedger &mdash; 2026 US Merchant Fee &amp; Reverse Invoice Calculator</a></li><li><strong>Interactive HTML &amp; Schema.org Dataset Mirror:</strong> <a href=\"https://carleybatteries.github.io/us-payment-fee-benchmarks-2026/\">carleybatteries.github.io/us-payment-fee-benchmarks-2026/</a></li></ul>",
+  "creators": [
+    {
+      "name": "Ozkan, Batuhan"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "payment processing fees",
+    "stripe fees",
+    "paypal fees",
+    "marketplace fees",
+    "reverse invoice",
+    "fintech",
+    "us ecommerce",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://carleybatteries.github.io/us-payment-fee-benchmarks-2026/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://usfeeledger.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
