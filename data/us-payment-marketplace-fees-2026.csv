@@ -1,0 +1,21 @@
+platform,category,baseline_percent_fee,fixed_fee_usd,payout_speed,best_for,calculator_url
+Stripe,payment-processors,,,2 business days (US ACH free),"US LLCs, SaaS apps, and B2B agencies billing over $650/invoice via ACH",https://usfeeledger.com/stripe/
+PayPal Business US,payment-processors,,,1-3 business days (US ACH free),High-trust consumer checkouts and international buyer familiarity,https://usfeeledger.com/paypal/
+Square US,payment-processors,,,1-2 business days (US ACH free),"Service businesses, payment links, and hybrid local + online sellers",https://usfeeledger.com/square/
+Wise Business US,payment-processors,,,Same day to 1 business day,"Remote agencies, freelancers, and international founders with US bank details",https://usfeeledger.com/wise-business/
+Braintree,payment-processors,,,2-3 business days (US ACH free),High-ticket ecommerce stores and SaaS teams wanting cards + PayPal + Venmo in one API,https://usfeeledger.com/braintree/
+Lemon Squeezy,merchant-of-record,,,"Bi-weekly (1st & 15th, $50 min)","Indie SaaS, software licenses, and digital downloads without global tax infrastructure",https://usfeeledger.com/lemon-squeezy/
+Paddle Billing,merchant-of-record,,,Monthly (15th via US ACH free),"Global B2B SaaS startups selling subscriptions across Europe, North America, and APAC",https://usfeeledger.com/paddle/
+Polar.sh,merchant-of-record,,,Stripe Connect Express to US ACH,"Developer tools, API metering, SaaS subscriptions, and open-source monetization",https://usfeeledger.com/polar/
+FastSpring,merchant-of-record,,,Bi-weekly or monthly US ACH,"Desktop software, B2B licenses, and high-ticket SaaS needing quote-to-cash MoR",https://usfeeledger.com/fastspring/
+Shopify,ecommerce-marketplaces,,,2-3 business days (US ACH free),Direct-to-consumer brands scaling past $600/month out of marketplaces,https://usfeeledger.com/shopify/
+Etsy Seller US,ecommerce-marketplaces,,,Daily or weekly (US ACH free),"High-margin digital templates, printables, and niche crafts leveraging built-in buyer search",https://usfeeledger.com/etsy/
+Gumroad,ecommerce-marketplaces,,,Weekly Friday (US ACH free),"Zero-setup ebooks, Notion templates, and digital downloads starting from $0/mo",https://usfeeledger.com/gumroad/
+Stan Store,ecommerce-marketplaces,,,Manual or scheduled ACH (0.25% + $0.25 cash-out),"Social creators selling digital downloads, courses, and coaching above $300/month",https://usfeeledger.com/stan-store/
+Patreon,creator-freelance,,,Manual or monthly auto-payout ($0.50 US ACH),"Podcasters, educators, and artists running recurring monthly fan tiers",https://usfeeledger.com/patreon/
+Substack,creator-freelance,,,Stripe 2-day rolling ACH (free),Writers monetizing paid newsletters with zero upfront CMS or email delivery cost,https://usfeeledger.com/substack/
+Upwork Freelancer,creator-freelance,,,5-day security period + 2-5 day US ACH,Solo consultants and developers acquiring initial US/EU client contracts,https://usfeeledger.com/upwork/
+TikTok Shop US,ecommerce-marketplaces,,,1-8 days after delivery (US ACH free),Viral consumer product brands leveraging creator-led video and live shopping traffic,https://usfeeledger.com/tiktok-shop/
+Whop Creator Storefront,ecommerce-marketplaces,,,Next-day or scheduled US ACH payout,"Paid Discords, trading/SaaS communities, digital downloads, and high-volume ticket sales",https://usfeeledger.com/whop/
+Skool Community,creator-freelance,,,Weekly US bank ACH payout,"Membership communities, coaching cohorts, and recurring creator groups",https://usfeeledger.com/skool/
+Kajabi Course & Coaching,creator-freelance,,,2 business days (US ACH free),"High-ticket coaches and course businesses scaling above $2,500/month",https://usfeeledger.com/kajabi/
